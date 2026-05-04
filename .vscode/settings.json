@@ -1,0 +1,14 @@
+{
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true,
+    "**/__pycache__": true,
+    "regression_env": true
+  },
+  "search.exclude": {
+    "**/.ipynb_checkpoints": true,
+    "**/__pycache__": true,
+    "regression_env": true
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}\\regression_env\\Scripts\\python.exe",
+  "jupyter.notebookFileRoot": "${workspaceFolder}"
+}
